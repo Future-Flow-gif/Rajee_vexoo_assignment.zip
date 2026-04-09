@@ -1,0 +1,22 @@
+1. Ingestion + Knowledge Pyramid
+Implemented sliding window (500 chars, overlap 100)
+Built 4-layer pyramid:
+Raw text
+Summary (truncated)
+Category (rule-based)
+Keywords (distilled knowledge)
+Retrieval via similarity matching across all layers
+2. GSM8K Training Setup
+Dataset: GSM8K (3000 train / 1000 test)
+Model: LLaMA 3.2 1B (simulated)
+Fine-tuning: LoRA (efficient training)
+Evaluation: Exact match (via Trainer)
+3. Key Design Decisions
+Used lightweight placeholders for modularity
+Designed pyramid for scalable RAG systems
+Chose LoRA for memory efficiency
+Built retrieval across abstraction levels
+4. Assumptions
+Limited compute → simulated training
+Simple similarity instead of embeddings
+Rule-based categorization for clarity
